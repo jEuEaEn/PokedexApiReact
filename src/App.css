@@ -1,0 +1,44 @@
+.TarjeticasDiv{
+  background: linear-gradient(45deg, red, white);
+  border-color: white 4px;
+  border-radius: 18px;
+  margin: 10px;
+  width: calc(33.333% - 20px);
+  min-height: 220px;
+  padding: 12px;
+  box-shadow: 0 10px 18px rgba(51, 68, 110, 0.15);
+  text-align: center;
+  box-sizing: border-box;
+  flex: 0 0 calc(33.333% - 20px);
+}
+
+.contenedor{
+  padding: 20px;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+img{
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+input{
+  width: 80%;
+  height: 36px;
+  border: 1px solid #cfd8ff;
+  border-radius: 999px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  background-color: #ffffff86;
+  color: black;
+}
